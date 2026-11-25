@@ -1,0 +1,832 @@
+#
+msgid ""
+msgstr ""
+"Language: km\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgctxt "field:account.configuration,use_invoice_report_cache:"
+msgid "Use Invoice Report Cache"
+msgstr "ប្រើឃ្លាំងសម្ងាត់សម្រាប់របាយការណ៍វិក្កយបត្រ"
+
+msgctxt "field:account.configuration.html_report,company:"
+msgid "Company"
+msgstr "ក្រុមហ៊ុន"
+
+msgctxt "field:account.configuration.html_report,use_invoice_report_cache:"
+msgid "Use Invoice Report Cache"
+msgstr "ប្រើឃ្លាំងសម្ងាត់សម្រាប់របាយការណ៍វិក្កយបត្រ"
+
+msgctxt "field:account.invoice,html_address:"
+msgid "HTML Party Address"
+msgstr "អាសយដ្ឋានភាគីសម្រាប់ HTML"
+
+msgctxt "field:account.invoice,html_lines_to_pay:"
+msgid "HTML Lines to Pay"
+msgstr "បន្ទាត់ដែលត្រូវទូទាត់សម្រាប់ HTML"
+
+msgctxt "field:account.invoice,html_party:"
+msgid "HTML Party"
+msgstr "ភាគីសម្រាប់ HTML"
+
+msgctxt "field:account.invoice,html_second_address:"
+msgid "HTML Second Address"
+msgstr "អាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:account.invoice,html_second_address_label:"
+msgid "HTML Second Address Label"
+msgstr "ស្លាកអាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:account.invoice,html_tax_identifier:"
+msgid "HTML Party Tax Identifier"
+msgstr "លេខអត្តសញ្ញាណកម្មសារពើពន្ធរបស់ភាគីសម្រាប់ HTML"
+
+msgctxt "field:account.invoice.line,html_discount:"
+msgid "HTML Discount"
+msgstr "ការបញ្ចុះតម្លៃសម្រាប់ HTML"
+
+msgctxt "field:account.invoice.line,html_product_code:"
+msgid "HTML Code"
+msgstr "កូដសម្រាប់ HTML"
+
+msgctxt "field:account.invoice.line,origin_line_key:"
+msgid "Origin Line Key"
+msgstr "គន្លឹះសម្គាល់បន្ទាត់ដើម"
+
+msgctxt "field:account.invoice.line,shipment_key:"
+msgid "Shipment Key"
+msgstr "គន្លឹះសម្គាល់ការដឹកជញ្ជូន"
+
+msgctxt "field:html.report.template,report:"
+msgid "Report"
+msgstr "របាយការណ៍"
+
+msgctxt "field:html.report.template,signature:"
+msgid "Signature"
+msgstr "ហត្ថលេខា"
+
+msgctxt "field:html.report.template,template:"
+msgid "Template"
+msgstr "គំរូ"
+
+msgctxt "field:html.report.template,template_used:"
+msgid "Template Used"
+msgstr "គំរូដែលបានប្រើ"
+
+msgctxt "field:html.template,all_content:"
+msgid "All Content"
+msgstr "មាតិកាទាំងអស់"
+
+msgctxt "field:html.template,content:"
+msgid "Content"
+msgstr "មាតិកា"
+
+msgctxt "field:html.template,data:"
+msgid "Content"
+msgstr "មាតិកា"
+
+msgctxt "field:html.template,filename:"
+msgid "Template path"
+msgstr "ផ្លូវទៅកាន់គំរូ"
+
+msgctxt "field:html.template,implements:"
+msgid "Signature"
+msgstr "ហត្ថលេខា"
+
+msgctxt "field:html.template,name:"
+msgid "Name"
+msgstr "ឈ្មោះ"
+
+msgctxt "field:html.template,parent:"
+msgid "Parent"
+msgstr "គំរូមេ"
+
+msgctxt "field:html.template,preview:"
+msgid "Preview"
+msgstr "មើលជាមុន"
+
+msgctxt "field:html.template,preview_filename:"
+msgid "Preview Filename"
+msgstr "ឈ្មោះឯកសារសម្រាប់មើលជាមុន"
+
+msgctxt "field:html.template,preview_placeholder_macros:"
+msgid "Use Placeholder for Macros"
+msgstr "ប្រើអត្ថបទជំនួសសម្រាប់ម៉ាក្រូ"
+
+msgctxt "field:html.template,preview_record:"
+msgid "Preview Record"
+msgstr "កំណត់ត្រាសម្រាប់មើលជាមុន"
+
+msgctxt "field:html.template,type:"
+msgid "Type"
+msgstr "ប្រភេទ"
+
+msgctxt "field:html.template,uses:"
+msgid "Uses"
+msgstr "ការប្រើប្រាស់"
+
+msgctxt "field:html.template.signature,name:"
+msgid "Name"
+msgstr "ឈ្មោះ"
+
+msgctxt "field:html.template.signature,templates:"
+msgid "Templates"
+msgstr "គំរូ"
+
+msgctxt "field:html.template.translation,lang:"
+msgid "Language"
+msgstr "ភាសា"
+
+msgctxt "field:html.template.translation,report:"
+msgid "Report"
+msgstr "របាយការណ៍"
+
+msgctxt "field:html.template.translation,src:"
+msgid "Source"
+msgstr "អត្ថបទដើម"
+
+msgctxt "field:html.template.translation,value:"
+msgid "Translation Value"
+msgstr "អត្ថបទបកប្រែ"
+
+msgctxt "field:html.template.usage,signature:"
+msgid "Signature"
+msgstr "ហត្ថលេខា"
+
+msgctxt "field:html.template.usage,template:"
+msgid "Template"
+msgstr "គំរូ"
+
+msgctxt "field:ir.action.report,html_content:"
+msgid "Content"
+msgstr "មាតិកា"
+
+msgctxt "field:ir.action.report,html_copies:"
+msgid "Number of copies"
+msgstr "ចំនួនច្បាប់ចម្លង"
+
+msgctxt "field:ir.action.report,html_extra_vertical_margin:"
+msgid "Extra Vertical Margin (cm)"
+msgstr "រឹមបញ្ឈាបន្ថែម (សម.)"
+
+msgctxt "field:ir.action.report,html_file_name:"
+msgid "Report File Name Pattern"
+msgstr "លំនាំឈ្មោះឯកសាររបាយការណ៍"
+
+msgctxt "field:ir.action.report,html_footer_content:"
+msgid "Footer Content"
+msgstr "មាតិកាបាតទំព័រ"
+
+msgctxt "field:ir.action.report,html_footer_template:"
+msgid "Footer"
+msgstr "បាតទំព័រ"
+
+msgctxt "field:ir.action.report,html_header_content:"
+msgid "Header Content"
+msgstr "មាតិកាក្បាលទំព័រ"
+
+msgctxt "field:ir.action.report,html_header_template:"
+msgid "Header"
+msgstr "ក្បាលទំព័រ"
+
+msgctxt "field:ir.action.report,html_last_footer_content:"
+msgid "Last Page Footer Content"
+msgstr "មាតិកាបាតទំព័រចុងក្រោយ"
+
+msgctxt "field:ir.action.report,html_last_footer_template:"
+msgid "Last Page Footer"
+msgstr "បាតទំព័រចុងក្រោយ"
+
+msgctxt "field:ir.action.report,html_side_margin:"
+msgid "Side Margin (cm)"
+msgstr "រឹមចំហៀង (សម.)"
+
+msgctxt "field:ir.action.report,html_template:"
+msgid "Body"
+msgstr "តួឯកសារ"
+
+msgctxt "field:ir.action.report,html_templates:"
+msgid "Templates"
+msgstr "គំរូ"
+
+msgctxt "field:ir.action.report,html_translations:"
+msgid "Translations"
+msgstr "ការបកប្រែ"
+
+msgctxt "field:ir.action.report,html_zipped:"
+msgid "Zipped"
+msgstr "បង្ហាប់ជា ZIP"
+
+msgctxt "field:ir.action.report,jinja_template:"
+msgid "Jinja Template"
+msgstr "គំរូ Jinja"
+
+msgctxt "field:product.product,html_code:"
+msgid "HTML Code"
+msgstr "កូដសម្រាប់ HTML"
+
+msgctxt "field:production,html_address:"
+msgid "HTML Party Address"
+msgstr "អាសយដ្ឋានភាគីសម្រាប់ HTML"
+
+msgctxt "field:production,html_party:"
+msgid "HTML Party"
+msgstr "ភាគីសម្រាប់ HTML"
+
+msgctxt "field:production,html_second_address:"
+msgid "HTML Second Address"
+msgstr "អាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:production,html_second_address_label:"
+msgid "HTML Second Address Label"
+msgstr "ស្លាកអាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:production,html_tax_identifier:"
+msgid "HTML Party Tax Identifier"
+msgstr "លេខអត្តសញ្ញាណកម្មសារពើពន្ធរបស់ភាគីសម្រាប់ HTML"
+
+msgctxt "field:production,show_lots:"
+msgid "Production"
+msgstr "ផលិតកម្ម"
+
+msgctxt "field:purchase.purchase,html_address:"
+msgid "HTML Party Address"
+msgstr "អាសយដ្ឋានភាគីសម្រាប់ HTML"
+
+msgctxt "field:purchase.purchase,html_party:"
+msgid "HTML Party"
+msgstr "ភាគីសម្រាប់ HTML"
+
+msgctxt "field:purchase.purchase,html_second_address:"
+msgid "HTML Second Address"
+msgstr "អាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:purchase.purchase,html_second_address_label:"
+msgid "HTML Second Address Label"
+msgstr "ស្លាកអាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:purchase.purchase,html_tax_identifier:"
+msgid "HTML Party Tax Identifier"
+msgstr "លេខអត្តសញ្ញាណកម្មសារពើពន្ធរបស់ភាគីសម្រាប់ HTML"
+
+msgctxt "field:sale.product_customer,notes:"
+msgid "Notes"
+msgstr "កំណត់ចំណាំ"
+
+msgctxt "field:sale.sale,html_address:"
+msgid "HTML Party Address"
+msgstr "អាសយដ្ឋានភាគីសម្រាប់ HTML"
+
+msgctxt "field:sale.sale,html_party:"
+msgid "HTML Party"
+msgstr "ភាគីសម្រាប់ HTML"
+
+msgctxt "field:sale.sale,html_second_address:"
+msgid "HTML Second Address"
+msgstr "អាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:sale.sale,html_second_address_label:"
+msgid "HTML Second Address Label"
+msgstr "ស្លាកអាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:sale.sale,html_tax_identifier:"
+msgid "HTML Party Tax Identifier"
+msgstr "លេខអត្តសញ្ញាណកម្មសារពើពន្ធរបស់ភាគីសម្រាប់ HTML"
+
+msgctxt "field:stock.move,html_discount:"
+msgid "HTML Discount"
+msgstr "ការបញ្ចុះតម្លៃសម្រាប់ HTML"
+
+msgctxt "field:stock.move,origin_key:"
+msgid "Origin Key"
+msgstr "គន្លឹះសម្គាល់ប្រភពដើម"
+
+msgctxt "field:stock.move,sort_key:"
+msgid "key"
+msgstr "គន្លឹះសម្គាល់"
+
+msgctxt "field:stock.shipment.in,show_lots:"
+msgid "Show Lots"
+msgstr "បង្ហាញឡូត៍"
+
+msgctxt "field:stock.shipment.in.return,html_address:"
+msgid "HTML Party Address"
+msgstr "អាសយដ្ឋានភាគីសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.in.return,html_party:"
+msgid "HTML Party"
+msgstr "ភាគីសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.in.return,html_second_address:"
+msgid "HTML Second Address"
+msgstr "អាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.in.return,html_second_address_label:"
+msgid "HTML Second Address Label"
+msgstr "ស្លាកអាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.in.return,html_tax_identifier:"
+msgid "HTML Party Tax Identifier"
+msgstr "លេខអត្តសញ្ញាណកម្មសារពើពន្ធរបស់ភាគីសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.in.return,show_lots:"
+msgid "Show Lots"
+msgstr "បង្ហាញឡូត៍"
+
+msgctxt "field:stock.shipment.internal,html_address:"
+msgid "HTML Party Address"
+msgstr "អាសយដ្ឋានភាគីសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.internal,html_party:"
+msgid "HTML Party"
+msgstr "ភាគីសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.internal,html_second_address:"
+msgid "HTML Second Address"
+msgstr "អាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.internal,html_second_address_label:"
+msgid "HTML Second Address Label"
+msgstr "ស្លាកអាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.internal,html_tax_identifier:"
+msgid "HTML Party Tax Identifier"
+msgstr "លេខអត្តសញ្ញាណកម្មសារពើពន្ធរបស់ភាគីសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.internal,show_lots:"
+msgid "Show Lots"
+msgstr "បង្ហាញឡូត៍"
+
+msgctxt "field:stock.shipment.out,html_address:"
+msgid "HTML Party Address"
+msgstr "អាសយដ្ឋានភាគីសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.out,html_party:"
+msgid "HTML Party"
+msgstr "ភាគីសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.out,html_second_address:"
+msgid "HTML Second Address"
+msgstr "អាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.out,html_second_address_label:"
+msgid "HTML Second Address Label"
+msgstr "ស្លាកអាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.out,html_tax_identifier:"
+msgid "HTML Party Tax Identifier"
+msgstr "លេខអត្តសញ្ញាណកម្មសារពើពន្ធរបស់ភាគីសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.out,show_lots:"
+msgid "Show Lots"
+msgstr "បង្ហាញឡូត៍"
+
+msgctxt "field:stock.shipment.out,sorted_keys:"
+msgid "key"
+msgstr "គន្លឹះសម្គាល់"
+
+msgctxt "field:stock.shipment.out,sorted_lines:"
+msgid "Sorted Lines"
+msgstr "បន្ទាត់ដែលបានតម្រៀប"
+
+msgctxt "field:stock.shipment.out.return,html_address:"
+msgid "HTML Party Address"
+msgstr "អាសយដ្ឋានភាគីសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.out.return,html_party:"
+msgid "HTML Party"
+msgstr "ភាគីសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.out.return,html_second_address:"
+msgid "HTML Second Address"
+msgstr "អាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.out.return,html_second_address_label:"
+msgid "HTML Second Address Label"
+msgstr "ស្លាកអាសយដ្ឋានទីពីរសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.out.return,html_tax_identifier:"
+msgid "HTML Party Tax Identifier"
+msgstr "លេខអត្តសញ្ញាណកម្មសារពើពន្ធរបស់ភាគីសម្រាប់ HTML"
+
+msgctxt "field:stock.shipment.out.return,show_lots:"
+msgid "Show Lots"
+msgstr "បង្ហាញឡូត៍"
+
+msgctxt "help:ir.action.report,html_file_name:"
+msgid ""
+"By default, the file name is generated from the report name and the record’s "
+"full name. To customize the file name, define a Jinja2 pattern. The record is"
+" evaluated as a DualRecord, so fields must be accessed through raw or render."
+" Example: demo-{{ record.render.rec_name }}"
+msgstr ""
+"តាមលំនាំដើម ឈ្មោះឯកសារត្រូវបានបង្កើតពីឈ្មោះរបាយការណ៍ "
+"និងឈ្មោះពេញរបស់កំណត់ត្រា។ ដើម្បីកំណត់ឈ្មោះឯកសារតាមតម្រូវការ សូមកំណត់លំនាំ "
+"Jinja2។ ប្រព័ន្ធប្រើកំណត់ត្រាជា DualRecord ដូច្នេះត្រូវចូលប្រើវាលតាមរយៈ raw ឬ"
+" render។ ឧទាហរណ៍៖ demo-{{ record.render.rec_name }}"
+
+msgctxt "help:ir.action.report,html_zipped:"
+msgid "If set, a zip file with a document per record will be created."
+msgstr ""
+"បើជ្រើសរើសជម្រើសនេះ ប្រព័ន្ធនឹងបង្កើតឯកសារ ZIP "
+"ដែលមានឯកសារមួយសម្រាប់កំណត់ត្រានីមួយៗ។"
+
+msgctxt "model:account.configuration.html_report,name:"
+msgid "Account Configuration HTML Report"
+msgstr "ការកំណត់របាយការណ៍ HTML សម្រាប់គណនេយ្យ"
+
+msgctxt "model:html.report.template,name:"
+msgid "HTML Report - Template"
+msgstr "របាយការណ៍ HTML និងគំរូ"
+
+msgctxt "model:html.template,name:"
+msgid "HTML Template"
+msgstr "គំរូ HTML"
+
+msgctxt "model:html.template.signature,name:"
+msgid "HTML Template Signature"
+msgstr "ហត្ថលេខាគំរូ HTML"
+
+msgctxt "model:html.template.translation,name:"
+msgid "HTML Template Translation"
+msgstr "ការបកប្រែគំរូ HTML"
+
+msgctxt "model:html.template.usage,name:"
+msgid "HTML Template Usage"
+msgstr "ការប្រើប្រាស់គំរូ HTML"
+
+msgctxt "model:ir.action,name:act_action_report_form"
+msgid "Reports"
+msgstr "របាយការណ៍"
+
+msgctxt "model:ir.action,name:act_report_html_translation_form2"
+msgid "HTML Translations"
+msgstr "ការបកប្រែ HTML"
+
+msgctxt "model:ir.action,name:act_template_translation_form"
+msgid "Template Translation"
+msgstr "ការបកប្រែគំរូ"
+
+msgctxt "model:ir.action,name:html_report_customer_refund_note"
+msgid "Customer Refund Note"
+msgstr "ប័ណ្ណប្រគល់ទំនិញត្រឡប់ពីអតិថិជន"
+
+msgctxt "model:ir.action,name:html_report_delivery_note"
+msgid "Delivery Note"
+msgstr "ប័ណ្ណដឹកជញ្ជូន"
+
+msgctxt "model:ir.action,name:html_report_internal_picking_note"
+msgid "Internal Picking Note"
+msgstr "ប័ណ្ណរៀបចំទំនិញផ្ទៃក្នុង"
+
+msgctxt "model:ir.action,name:html_report_location_inventory_valued"
+msgid "Location Inventory Value"
+msgstr "តម្លៃសារពើភណ្ឌតាមទីតាំង"
+
+msgctxt "model:ir.action,name:html_report_inventory"
+msgid "Inventory"
+msgstr "សារពើភណ្ឌ"
+
+msgctxt "model:ir.action,name:html_report_blind_inventory"
+msgid "Blind Count"
+msgstr "ការរាប់ស្តុកដោយមិនបង្ហាញបរិមាណរំពឹងទុក"
+
+msgctxt "model:ir.action,name:html_report_inventory_valued"
+msgid "Stock Inventory Valued"
+msgstr "សារពើភណ្ឌស្តុកគិតជាតម្លៃ"
+
+msgctxt "model:ir.action,name:html_report_invoice"
+msgid "Invoice"
+msgstr "វិក្កយបត្រ"
+
+msgctxt "model:ir.action,name:html_report_picking_note"
+msgid "Picking Note"
+msgstr "ប័ណ្ណរៀបចំទំនិញ"
+
+msgctxt "model:ir.action,name:html_report_production"
+msgid "Production"
+msgstr "ផលិតកម្ម"
+
+msgctxt "model:ir.action,name:html_report_purchase"
+msgid "Purchase"
+msgstr "បញ្ជាទិញ"
+
+msgctxt "model:ir.action,name:html_report_purchase_simplified"
+msgid "Purchase Simplified"
+msgstr "បញ្ជាទិញសង្ខេប"
+
+msgctxt "model:ir.action,name:html_report_refund_note"
+msgid "Refund Note"
+msgstr "ប័ណ្ណប្រគល់ទំនិញត្រឡប់"
+
+msgctxt "model:ir.action,name:html_report_sale"
+msgid "Sale"
+msgstr "បញ្ជាលក់"
+
+msgctxt "model:ir.action,name:html_report_sale_proforma"
+msgid "Proforma"
+msgstr "វិក្កយបត្របឋម"
+
+msgctxt "model:ir.action,name:html_report_shipment_in_restocking_list"
+msgid "Restocking List"
+msgstr "បញ្ជីបំពេញស្តុក"
+
+msgctxt "model:ir.action,name:html_report_valued_delivery_note"
+msgid "Valued Delivery Note"
+msgstr "ប័ណ្ណដឹកជញ្ជូនដែលបង្ហាញតម្លៃ"
+
+msgctxt "model:ir.action,name:html_report_module"
+msgid "Module List"
+msgstr "បញ្ជីម៉ូឌុល"
+
+#, python-format
+msgctxt "model:ir.message,text:missing_signatures"
+msgid "\"%(template)s\" missing signatures: %(missing)s"
+msgstr "គំរូ «%(template)s» ខ្វះហត្ថលេខាទាំងនេះ៖ %(missing)s"
+
+#, python-format
+msgctxt "model:ir.message,text:msg_error_timeout"
+msgid "The process was interrupted by %(seconds)s seconds timeout."
+msgstr "ដំណើរការត្រូវបានបញ្ឈប់ ព្រោះលើសពេលកំណត់ %(seconds)s វិនាទី។"
+
+#, python-format
+msgctxt "model:ir.message,text:msg_exception_timeout"
+msgid ""
+"There was an exception rendering the report:\n"
+"%(result)s"
+msgstr ""
+"មានកំហុសពេលបង្កើតរបាយការណ៍៖\n"
+"%(result)s"
+
+msgctxt "model:ir.message,text:msg_no"
+msgid "No"
+msgstr "ទេ"
+
+msgctxt "model:ir.message,text:msg_queue_empty"
+msgid "The queue (timeout) was empty and can not render the report."
+msgstr ""
+"ពេលរង់ចាំបានផុតកំណត់ ហើយជួររង់ចាំនៅទទេ ដូច្នេះមិនអាចបង្កើតរបាយការណ៍បានទេ។"
+
+msgctxt "model:ir.message,text:msg_yes"
+msgid "Yes"
+msgstr "បាទ/ចាស"
+
+msgctxt "model:ir.message,text:nullslat_incorrect_format"
+msgid "The nullslast filter only accept a list of tuples."
+msgstr "តម្រង nullslast ទទួលយកតែបញ្ជីនៃទូពល (tuple) ប៉ុណ្ណោះ។"
+
+#, python-format
+msgctxt "model:ir.message,text:render_error"
+msgid "The following error was found rendering report \"%(report)s\": %(error)s"
+msgstr "មានកំហុសពេលបង្កើតរបាយការណ៍ «%(report)s»៖ %(error)s"
+
+#, python-format
+msgctxt "model:ir.message,text:template_error"
+msgid ""
+"The following template error was found parsing report \"%(report)s\": "
+"%(error)s"
+msgstr "មានកំហុសក្នុងគំរូពេលវិភាគរបាយការណ៍ «%(report)s»៖ %(error)s"
+
+#, python-format
+msgctxt "model:ir.message,text:unused_signatures"
+msgid "\"%(template)s\" unused signatures: %(unused)s"
+msgstr "គំរូ «%(template)s» មានហត្ថលេខាដែលមិនបានប្រើ៖ %(unused)s"
+
+msgctxt "model:ir.ui.menu,name:menu_html"
+msgid "HTML Reports"
+msgstr "របាយការណ៍ HTML"
+
+msgctxt "model:ir.ui.menu,name:menu_report_template_form"
+msgid "Report - Templates"
+msgstr "គំរូរបាយការណ៍"
+
+msgctxt "model:ir.ui.menu,name:menu_signature_form"
+msgid "Signatures"
+msgstr "ហត្ថលេខា"
+
+msgctxt "model:ir.ui.menu,name:menu_template_form"
+msgid "Templates"
+msgstr "គំរូ"
+
+msgctxt "selection:html.template,type:"
+msgid "Base"
+msgstr "មូលដ្ឋាន"
+
+msgctxt "selection:html.template,type:"
+msgid "Block"
+msgstr "ប្លុក"
+
+msgctxt "selection:html.template,type:"
+msgid "Extension"
+msgstr "ផ្នែកបន្ថែម"
+
+msgctxt "selection:html.template,type:"
+msgid "Footer"
+msgstr "បាតទំព័រ"
+
+msgctxt "selection:html.template,type:"
+msgid "Header"
+msgstr "ក្បាលទំព័រ"
+
+msgctxt "selection:html.template,type:"
+msgid "Macro"
+msgstr "ម៉ាក្រូ"
+
+msgctxt "view:account.configuration:"
+msgid "HTML Report"
+msgstr "របាយការណ៍ HTML"
+
+msgctxt "view:ir.action.report:"
+msgid "HTML Report"
+msgstr "របាយការណ៍ HTML"
+
+msgctxt "view:ir.action.report:"
+msgid "Jinja Template"
+msgstr "គំរូ Jinja"
+
+msgctxt "xgettext:x:"
+msgid "Proforma"
+msgstr "វិក្កយបត្របឋម"
+
+msgctxt "xgettext:x:"
+msgid "Credit Note"
+msgstr "ប័ណ្ណឥណទាន"
+
+msgctxt "xgettext:x:"
+msgid "Invoice"
+msgstr "វិក្កយបត្រ"
+
+msgctxt "xgettext:x:"
+msgid "Draft"
+msgstr "សេចក្តីព្រាង"
+
+msgctxt "xgettext:x:"
+msgid "Restocking List"
+msgstr "បញ្ជីបំពេញស្តុក"
+
+msgctxt "xgettext:x:"
+msgid "Module List"
+msgstr "បញ្ជីម៉ូឌុល"
+
+msgctxt "xgettext:x:"
+msgid "This report lists the selected modules and their dependencies."
+msgstr ""
+"របាយការណ៍នេះរាយបញ្ជីម៉ូឌុលដែលបានជ្រើសរើស "
+"និងម៉ូឌុលដែលវាត្រូវការដើម្បីដំណើរការ។"
+
+msgctxt "xgettext:x:"
+msgid "Inventory Total"
+msgstr "សារពើភណ្ឌសរុប"
+
+msgctxt "model:ir.action,name:html_report_total_inventory"
+msgid "Total Inventory"
+msgstr "សារពើភណ្ឌសរុប"
+
+msgctxt "model:ir.action,name:html_report_total_inventory_xlsx"
+msgid "Total Inventory"
+msgstr "សារពើភណ្ឌសរុប"
+
+msgctxt "model:ir.action,name:wizard_print_total_inventory"
+msgid "Total Inventory"
+msgstr "សារពើភណ្ឌសរុប"
+
+msgctxt "model:ir.ui.menu,name:menu_print_total_inventory"
+msgid "Total Inventory"
+msgstr "សារពើភណ្ឌសរុប"
+
+msgctxt "model:html_report.stock.print_total_inventory.start,name:"
+msgid "Stock Total Inventory"
+msgstr "សារពើភណ្ឌស្តុកសរុប"
+
+msgctxt "field:html_report.stock.print_total_inventory.start,date:"
+msgid "Date"
+msgstr "កាលបរិច្ឆេទ"
+
+msgctxt "field:html_report.stock.print_total_inventory.start,group_by_lot:"
+msgid "Group by Lot"
+msgstr "ដាក់ជាក្រុមតាមឡូត៍"
+
+msgctxt "field:html_report.stock.print_total_inventory.start,locations:"
+msgid "Locations"
+msgstr "ទីតាំង"
+
+msgctxt "field:html_report.stock.print_total_inventory.start,order:"
+msgid "Order"
+msgstr "លំដាប់តម្រៀប"
+
+msgctxt "field:html_report.stock.print_total_inventory.start,output_format:"
+msgid "Format"
+msgstr "ទម្រង់"
+
+msgctxt "field:html_report.stock.print_total_inventory.start,products:"
+msgid "Products"
+msgstr "ផលិតផល"
+
+msgctxt "field:html_report.stock.print_total_inventory.start,quantities:"
+msgid "Quantities"
+msgstr "បរិមាណ"
+
+msgctxt "field:html_report.stock.print_total_inventory.start,timeout:"
+msgid "Timeout"
+msgstr "រយៈពេលរង់ចាំអតិបរមា"
+
+msgctxt "help:html_report.stock.print_total_inventory.start,timeout:"
+msgid "Timeout in seconds"
+msgstr "រយៈពេលរង់ចាំអតិបរមាគិតជាវិនាទី"
+
+msgctxt "selection:html_report.stock.print_total_inventory.start,order:"
+msgid "Location"
+msgstr "ទីតាំង"
+
+msgctxt "selection:html_report.stock.print_total_inventory.start,order:"
+msgid "Product"
+msgstr "ផលិតផល"
+
+msgctxt ""
+"selection:html_report.stock.print_total_inventory.start,output_format:"
+msgid "Excel"
+msgstr "Excel"
+
+msgctxt ""
+"selection:html_report.stock.print_total_inventory.start,output_format:"
+msgid "HTML"
+msgstr "HTML"
+
+msgctxt ""
+"selection:html_report.stock.print_total_inventory.start,output_format:"
+msgid "PDF"
+msgstr "PDF"
+
+msgctxt "selection:html_report.stock.print_total_inventory.start,quantities:"
+msgid "All"
+msgstr "ទាំងអស់"
+
+msgctxt "selection:html_report.stock.print_total_inventory.start,quantities:"
+msgid "Negative"
+msgstr "អវិជ្ជមាន"
+
+msgctxt "selection:html_report.stock.print_total_inventory.start,quantities:"
+msgid "Positive"
+msgstr "វិជ្ជមាន"
+
+msgctxt "wizard_button:html_report.stock.print_total_inventory,start,end:"
+msgid "Cancel"
+msgstr "បោះបង់"
+
+msgctxt "wizard_button:html_report.stock.print_total_inventory,start,print_:"
+msgid "Print"
+msgstr "បោះពុម្ព"
+
+msgctxt "xgettext:x:"
+msgid "Location"
+msgstr "ទីតាំង"
+
+msgctxt "xgettext:x:"
+msgid "Product"
+msgstr "ផលិតផល"
+
+msgctxt "xgettext:x:"
+msgid "Lot"
+msgstr "ឡូត៍"
+
+msgctxt "xgettext:x:"
+msgid "Quantity"
+msgstr "បរិមាណ"
+
+msgctxt "xgettext:x:"
+msgid "Total Inventory"
+msgstr "សារពើភណ្ឌសរុប"
+
+msgctxt "xgettext:x:"
+msgid "No records found"
+msgstr "រកមិនឃើញកំណត់ត្រាទេ"
+
+msgctxt "xgettext:x:"
+msgid "Customer Shipment"
+msgstr "ការដឹកទំនិញទៅអតិថិជន"
+
+msgctxt "xgettext:x:"
+msgid "Supplier Shipment"
+msgstr "ការដឹកទំនិញពីអ្នកផ្គត់ផ្គង់"
+
+msgctxt "field:purchase.line,html_discount:"
+msgid "HTML Discount"
+msgstr "ការបញ្ចុះតម្លៃសម្រាប់ HTML"
+
+msgctxt "field:sale.line,html_discount:"
+msgid "HTML Discount"
+msgstr "ការបញ្ចុះតម្លៃសម្រាប់ HTML"
+
+msgctxt "field:stock.inventory,show_lots:"
+msgid "Show Lots"
+msgstr "បង្ហាញឡូត៍"
+
+msgctxt "model:ir.action,name:report_valued_delivery_note_keyword"
+msgid "Proforma"
+msgstr "វិក្កយបត្របឋម"
+
+msgctxt "selection:ir.translation,type:"
+msgid "HTML Report"
+msgstr "របាយការណ៍ HTML"
