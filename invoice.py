@@ -28,6 +28,11 @@ class Invoice(HTMLPartyInfoMixin, metaclass=PoolMeta):
         cls.html_party.context = {'company': Eval('company', -1)}
         cls.html_party.depends = ['company']
 
+    def get_html_tax_identifier(self, name):
+        if self.party_tax_identifier:
+            return self.party_tax_identifier.id
+        return super().get_html_tax_identifier(name)
+
     def get_html_address(self, name):
         return (self.invoice_address and self.invoice_address.id
             or super().get_html_address(name))
