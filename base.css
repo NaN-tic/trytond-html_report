@@ -47,6 +47,7 @@ header {
 }
 
 .invoice-header .invoice-heading {
+    table-layout: fixed;
     margin-bottom: 4mm;
 }
 
