@@ -367,8 +367,7 @@ class DominateReport(HTMLReportMixin, metaclass=PoolMeta):
             for record in records:
                 language = cls.language([record])
                 Lang = Pool().get('ir.lang')
-                langs = Lang.search([('code', '=', language)], limit=1)
-                lang = langs[0] if langs else 'en'
+                lang = Lang.get(language)
                 with Transaction().set_context(
                         language=language,
                         html_report_language=lang):
@@ -403,8 +402,7 @@ class DominateReport(HTMLReportMixin, metaclass=PoolMeta):
         else:
             language = cls.language(records)
             Lang = Pool().get('ir.lang')
-            langs = Lang.search([('code', '=', language)], limit=1)
-            lang = langs[0] if langs else 'en'
+            lang = Lang.get(language)
             with Transaction().set_context(
                     language=language,
                     html_report_language=lang):

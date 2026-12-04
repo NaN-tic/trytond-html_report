@@ -85,8 +85,7 @@ def render(value, digits=2, lang=None, filename=None):
                 'string. Potential performance issue.')
             language = Transaction().language or 'en'
             Lang = Pool().get('ir.lang')
-            langs = Lang.search([('code', '=', language)], limit=1)
-            lang = langs[0] if langs else 'en'
+            lang = Lang.get(language)
 
     if isinstance(value, (float, Decimal)):
         context = Transaction().context
@@ -126,8 +125,7 @@ class Formatter:
         lang = self.__langs.get(locale)
         if lang:
             return lang
-        langs = Lang.search([('code', '=', locale or 'en')], limit=1)
-        lang = langs[0] if langs else 'en'
+        lang = Lang.get(locale or 'en')
         self.__langs[locale] = lang
         return lang
 
@@ -472,10 +470,7 @@ class HTMLReportMixin:
 
         locale = Transaction().context.get('report_lang',
             Transaction().language).split('_')[0]
-        langs = Lang.search([
-                ('code', '=', locale or 'en'),
-                ], limit=1)
-        lang = langs[0] if langs else 'en'
+        lang = Lang.get(locale or 'en')
         return {
             'base64': base64,
             'currencyformat': partial(numbers.format_currency, locale=locale),
