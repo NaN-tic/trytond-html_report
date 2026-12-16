@@ -278,6 +278,11 @@ class StockReportMixin(DominateReport):
         return Transaction().language or 'en'
 
     @classmethod
+    def show_logo(cls, record):
+        if logo := record.company.render.logo:
+            return img(cls='logo', src=logo)
+
+    @classmethod
     def _header_with_document_info(cls, action, data, records,
             document_info_node):
         record, = records
@@ -287,9 +292,9 @@ class StockReportMixin(DominateReport):
             with header_tag(id='header'):
                 with table():
                     with tr():
-                        with td():
-                            if company.render.logo:
-                                img(cls='logo', src=company.render.logo)
+                        with td() as cell:
+                            if logo := cls.show_logo(record):
+                                cell.add(logo)
                         with td() as cell:
                             if document_info_node is not None:
                                 cell.add(document_info_node)
