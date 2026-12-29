@@ -446,6 +446,25 @@ class DominateReport(HTMLReportMixin, metaclass=PoolMeta):
         return extension, document
 
     @classmethod
+    def get_filename_parts(cls, action, records):
+        """Return the filename base and a suffix preserved when shortening."""
+        action_name = cls.get_name(action)
+        count_suffix = ''
+        if records:
+            if action.html_file_name:
+                filename = '-'.join(
+                    cls.render_jinja(action.html_file_name, record=record)
+                    for record in records[:5])
+            else:
+                names = '-'.join(r.render.rec_name for r in records[:5])
+                filename = '%s-%s' % (action_name, names)
+                if len(records) > 5:
+                    count_suffix = '__' + str(len(records) - 5)
+        else:
+            filename = action_name
+        return filename, count_suffix
+
+    @classmethod
     def execute(cls, ids, data):
         action, model = cls.get_action(data)
         cls.check_access(action, model, ids)
@@ -453,7 +472,6 @@ class DominateReport(HTMLReportMixin, metaclass=PoolMeta):
         if action.template_extension != 'html':
             return super().execute(ids, data)
 
-        action_name = cls.get_name(action)
         side_margin = action.html_side_margin
         if side_margin is None:
             side_margin = cls.side_margin
@@ -483,19 +501,11 @@ class DominateReport(HTMLReportMixin, metaclass=PoolMeta):
             if model and ids:
                 records = cls._get_dual_records(ids, model, data)
 
-                if action.html_file_name:
-                    filename = slugify('-'.join(
-                            cls.render_jinja(
-                                action.html_file_name, record=record)
-                            for record in records[:5]))
-                else:
-                    suffix = '-'.join(r.render.rec_name for r in records[:5])
-                    if len(records) > 5:
-                        suffix += '__' + str(len(records[5:]))
-                    filename = slugify('%s-%s' % (action_name, suffix))
-            else:
-                records = []
-                filename = slugify(action_name)
+            filename, suffix = cls.get_filename_parts(action, records)
+            # Leave room for extensions and browser download suffixes.
+            max_name_bytes = 180 - len(suffix.encode('utf-8'))
+            filename = (slugify(filename).encode('utf-8')[:max_name_bytes]
+                .decode('utf-8', errors='ignore') + suffix)
 
             if is_zip:
                 content = BytesIO()
