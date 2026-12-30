@@ -797,3 +797,39 @@ msgstr "Albarán de cliente"
 msgctxt "xgettext:x:"
 msgid "Supplier Shipment"
 msgstr "Albarán de proveedor"
+
+msgctxt "field:purchase.line,html_discount:"
+msgid "HTML Discount"
+msgstr "Descuento HTML"
+
+msgctxt "field:sale.line,html_discount:"
+msgid "HTML Discount"
+msgstr "Descuento HTML"
+
+msgctxt "field:stock.inventory,show_lots:"
+msgid "Show Lots"
+msgstr "Mostrar lotes"
+
+msgctxt "model:account.configuration.html_report,string:"
+msgid "Account Configuration Html Report"
+msgstr "Configuración contable de los informes HTML"
+
+msgctxt "model:html.template.translation,string:"
+msgid "Html Template Translation"
+msgstr "Traducciones de la plantilla HTML"
+
+msgctxt "model:html_report.dominate.common,string:"
+msgid "Html Report Dominate Common"
+msgstr "Elementos comunes de informes HTML con Dominate"
+
+msgctxt "model:html_report.stock.print_total_inventory.start,string:"
+msgid "Html Report Stock Print Total Inventory Start"
+msgstr "Inventario total de stock"
+
+msgctxt "model:ir.action,name:report_valued_delivery_note_keyword"
+msgid "Proforma"
+msgstr "Proforma"
+
+msgctxt "selection:ir.translation,type:"
+msgid "HTML Report"
+msgstr "Informe HTML"
